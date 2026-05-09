@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-*/
+build/
+
+# Vite cache
+.vite/
+node_modules/.vite/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Misc
+*.tgz
+.npm
+.eslintcache
+.cache/
+coverage/
+
+# Project housekeeping (one-off setup notes, not needed in repo)
+FIX-STEPS.md
+package-json-patch.json
