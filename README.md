@@ -1,4 +1,4 @@
-# Wander & Wonder
+# Miles and Mornings
 
 A travel blog prototype built with **React + Vite + Tailwind CSS v3**. Includes destination guides, travel tips, booking resources, and full AdSense-ready legal pages.
 
@@ -64,7 +64,7 @@ npm run preview   # preview the production build locally
 
 ## Customization checklist before going live
 
-- Replace placeholder emails (`hello@wanderandwonder.com`, etc.) with your real domain emails
+- Replace placeholder emails (`hello@milesandmornings.com`, etc.) with your real domain emails
 - Replace example postal address note in the contact page
 - Update brand name and tagline in `App.jsx` (`SITE` constant) if needed
 - Replace stock images in `imagePool` with your own images
